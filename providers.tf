@@ -7,10 +7,6 @@ terraform {
       version = "~> 5.0"
     }
   }
-
-  #   backend "local" {
-  #   path = "/home/caroa/apps/fundamentos/terraform/terraform.tfstate"
-  # }
 }
 
 
